@@ -45,7 +45,7 @@
     "eslint": "^10.8.0",
     "eslint-plugin-oxlint": "^1.94.0",
     "eslint-plugin-svelte": "^3.24.1",
-    "globals": "^17.8.0",
+    "globals": "^17.14.0",
     "jsdom": "^30.0.1",
     "mdsvex": "^0.12.8",
     "oxfmt": "0.77.0",
